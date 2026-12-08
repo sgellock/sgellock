@@ -1,15 +1,15 @@
-![Contribution totals for the past 365 days](./.github/assets/profile-0-6b996900268a.svg#gh-light-mode-only)
-![Contribution totals for the past 365 days](./.github/assets/profile-0-614ff2dc3dae.svg#gh-dark-mode-only)
+![Contribution totals for the past 365 days](./.github/assets/profile-0-e51652f71270.svg#gh-light-mode-only)
+![Contribution totals for the past 365 days](./.github/assets/profile-0-868bd9793b7d.svg#gh-dark-mode-only)
 
-![Weekly contribution activity for the past 90 days](./.github/assets/profile-1-ed1f0eb845b3.svg#gh-light-mode-only)
-![Weekly contribution activity for the past 90 days](./.github/assets/profile-1-e06b9a9ff15e.svg#gh-dark-mode-only)
+![Weekly contribution activity for the past 90 days](./.github/assets/profile-1-b3cd3a2bdec6.svg#gh-light-mode-only)
+![Weekly contribution activity for the past 90 days](./.github/assets/profile-1-67efa3c43385.svg#gh-dark-mode-only)
 
 ![Active repositories and their primary languages](./.github/assets/profile-2-5e57ec674429.svg#gh-light-mode-only)
 ![Active repositories and their primary languages](./.github/assets/profile-2-5f025adbc085.svg#gh-dark-mode-only)
 
 **Reporting period:** 2025-12-08 – 2026-12-07 (365 complete UTC days).
 
-**Last successful refresh:** 2026-12-08 00:36 UTC.
+**Last successful refresh:** 2026-12-08 22:29 UTC.
 
 **Coverage:** Public and private contribution history available to the credential. Repository details are published only as aggregate counts.
 
@@ -18,12 +18,12 @@
 
 | Metric | Value |
 | --- | ---: |
-| Contributions | 3,790 |
-| Commit contributions | 3,135 |
+| Contributions | 3,792 |
+| Commit contributions | 3,138 |
 | Pull requests opened | 554 |
 | Reviews submitted | 6 |
 | Active repositories | 8 |
-| Contributions in the past 90 days | 252 |
+| Contributions in the past 90 days | 255 |
 | Active days in the past 30 days | 3 |
 
 | Activity period | Contributions |
@@ -40,7 +40,7 @@
 | 2026-11-10 – 2026-11-16 | 0 |
 | 2026-11-17 – 2026-11-23 | 0 |
 | 2026-11-24 – 2026-11-30 | 3 |
-| 2026-12-01 – 2026-12-07 | 62 |
+| 2026-12-01 – 2026-12-07 | 65 |
 
 TypeScript: 5 active repositories · JavaScript: 1 active repositories · Python: 1 active repositories · Shell: 1 active repositories
 
