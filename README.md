@@ -9,7 +9,7 @@
 
 **Reporting period:** 2025-12-16 – 2026-12-15 (365 complete UTC days).
 
-**Last successful refresh:** 2026-12-16 05:05 UTC.
+**Last successful refresh:** 2026-12-16 20:21 UTC.
 
 **Coverage:** Public and private contribution history available to the credential. Repository details are published only as aggregate counts.
 
