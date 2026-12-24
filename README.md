@@ -1,15 +1,15 @@
-![Contribution totals for the past 365 days](./.github/assets/profile-0-a89b0c5d3ff1.svg#gh-light-mode-only)
-![Contribution totals for the past 365 days](./.github/assets/profile-0-0ee1a09b2150.svg#gh-dark-mode-only)
+![Contribution totals for the past 365 days](./.github/assets/profile-0-73f0e7f933af.svg#gh-light-mode-only)
+![Contribution totals for the past 365 days](./.github/assets/profile-0-a0d8a85635fb.svg#gh-dark-mode-only)
 
-![Weekly contribution activity for the past 90 days](./.github/assets/profile-1-708364fbca78.svg#gh-light-mode-only)
-![Weekly contribution activity for the past 90 days](./.github/assets/profile-1-c9e36bcfc767.svg#gh-dark-mode-only)
+![Weekly contribution activity for the past 90 days](./.github/assets/profile-1-3ede8ebba9d7.svg#gh-light-mode-only)
+![Weekly contribution activity for the past 90 days](./.github/assets/profile-1-39d2e25ca2c7.svg#gh-dark-mode-only)
 
 ![Active repositories and their primary languages](./.github/assets/profile-2-5e57ec674429.svg#gh-light-mode-only)
 ![Active repositories and their primary languages](./.github/assets/profile-2-5f025adbc085.svg#gh-dark-mode-only)
 
-**Reporting period:** 2025-12-23 – 2026-12-22 (365 complete UTC days).
+**Reporting period:** 2025-12-24 – 2026-12-23 (365 complete UTC days).
 
-**Last successful refresh:** 2026-12-23 17:59 UTC.
+**Last successful refresh:** 2026-12-24 17:50 UTC.
 
 **Coverage:** Public and private contribution history available to the credential. Repository details are published only as aggregate counts.
 
@@ -18,29 +18,29 @@
 
 | Metric | Value |
 | --- | ---: |
-| Contributions | 3,689 |
-| Commit contributions | 3,031 |
-| Pull requests opened | 588 |
+| Contributions | 3,673 |
+| Commit contributions | 3,016 |
+| Pull requests opened | 587 |
 | Reviews submitted | 3 |
 | Active repositories | 8 |
-| Contributions in the past 90 days | 284 |
-| Active days in the past 30 days | 8 |
+| Contributions in the past 90 days | 286 |
+| Active days in the past 30 days | 9 |
 
 | Activity period | Contributions |
 | --- | ---: |
-| 2026-09-24 – 2026-09-29 | 16 |
-| 2026-09-30 – 2026-10-06 | 21 |
-| 2026-10-07 – 2026-10-13 | 42 |
-| 2026-10-14 – 2026-10-20 | 18 |
-| 2026-10-21 – 2026-10-27 | 8 |
-| 2026-10-28 – 2026-11-03 | 19 |
-| 2026-11-04 – 2026-11-10 | 2 |
-| 2026-11-11 – 2026-11-17 | 0 |
-| 2026-11-18 – 2026-11-24 | 0 |
-| 2026-11-25 – 2026-12-01 | 3 |
-| 2026-12-02 – 2026-12-08 | 76 |
-| 2026-12-09 – 2026-12-15 | 79 |
-| 2026-12-16 – 2026-12-22 | 0 |
+| 2026-09-25 – 2026-09-30 | 19 |
+| 2026-10-01 – 2026-10-07 | 18 |
+| 2026-10-08 – 2026-10-14 | 45 |
+| 2026-10-15 – 2026-10-21 | 20 |
+| 2026-10-22 – 2026-10-28 | 5 |
+| 2026-10-29 – 2026-11-04 | 16 |
+| 2026-11-05 – 2026-11-11 | 2 |
+| 2026-11-12 – 2026-11-18 | 0 |
+| 2026-11-19 – 2026-11-25 | 0 |
+| 2026-11-26 – 2026-12-02 | 3 |
+| 2026-12-03 – 2026-12-09 | 95 |
+| 2026-12-10 – 2026-12-16 | 60 |
+| 2026-12-17 – 2026-12-23 | 3 |
 
 TypeScript: 5 active repositories · JavaScript: 1 active repositories · Python: 1 active repositories · Shell: 1 active repositories
 
